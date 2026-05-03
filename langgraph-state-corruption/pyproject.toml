@@ -1,0 +1,13 @@
+[project]
+name = "langgraph-state-corruption"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhi Panchal", email = "58653309+abpanchal95@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=1.1.9",
+    "rich>=15.0.0",
+]
